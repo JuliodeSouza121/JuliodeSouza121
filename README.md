@@ -1,5 +1,5 @@
 # About Me:
-I am currently pursuing a postgraduate degree in Data Science at SENAC and hold a degree in Systems Analysis and Development. For over two years, I have been working at the National Civil Aviation Agency (ANAC), focusing on ETL processes, data analysis, and generating insights to support decision-making.<br>
+I have just finished a postgraduate degree in Data Science at SENAC and hold a degree in Systems Analysis and Development. For over three years, I have been working at the National Civil Aviation Agency (ANAC), focusing on ETL processes, data analysis, and generating insights to support decision-making.<br>
 
 
 ## Socials:
