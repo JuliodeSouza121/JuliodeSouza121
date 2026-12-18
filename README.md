@@ -27,7 +27,7 @@ I'm a **Data Analyst** with 3+ years of experience turning raw data into decisio
 - 📚 Pursuing a **B.S. in Software Development** at BYU–Idaho
 - 🌎 Brazil · Remote · English (C2) and Portuguese (native)
 
-## 🛠️ Tech stack
+## Tech stack
 
 <table>
   <tr>
@@ -74,7 +74,7 @@ I'm a **Data Analyst** with 3+ years of experience turning raw data into decisio
   </tr>
 </table>
 
-## 🚀 Featured projects
+## Featured projects
 
 | Project | What it does | Stack |
 |:--|:--|:--|
@@ -87,7 +87,7 @@ I'm a **Data Analyst** with 3+ years of experience turning raw data into decisio
 
 <p align="right"><a href="https://juliodesouza121.github.io/">See everything in my portfolio →</a></p>
 
-## 📊 GitHub stats
+## GitHub stats
 
 <p align="center">
   <img height="140" src="https://github-readme-stats.vercel.app/api?username=JuliodeSouza121&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&theme=github_dark&hide_border=true" alt="GitHub stats"/>
